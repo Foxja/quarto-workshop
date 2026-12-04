@@ -1,0 +1,32 @@
+---
+title: "My Quarto Page"
+author: "Nate Weinstein"
+date: today
+format: html
+execute:
+    echo: false
+---
+# Heading 1
+## Heading 2
+- Item 1
+- Item 2
+Regular text
+**Bold Text**
+*Italic*
+```{python}
+print("Hello world in Quarto")
+for i in range (0, 10):
+    print(i)
+```
+
+```{python}
+#| echo: false
+import matplotlib.pyplot as plt
+days = ["Mon", "Tue", "Wed", "Thu", "Fri"]
+temperature = [16, 18, 17, 21, 20]
+plt.plot(days, temperature, marker="o")
+plt.xlabel("Day")
+plt.ylabel("Temperture (degrees C)")
+plt.title("Daily Temperature")
+plt.show
+```
